@@ -1,0 +1,4 @@
+#Fri Dec 11 09:31:37 CET 2026
+base.0=/home/aurelio/claude_code_project/Gratte/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.gratte.MusicTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-11T08:31:11.056Z" hostname="GER" time="0.319">
+  <properties/>
+  <testcase name="everyVoicingOnlyUsesChordTones" classname="com.example.gratte.MusicTest" time="0.109"/>
+  <testcase name="everyLibraryChordHasADiagram" classname="com.example.gratte.MusicTest" time="0.199"/>
+  <testcase name="transposeAndParse" classname="com.example.gratte.MusicTest" time="0.001"/>
+  <testcase name="youtubeSearchForOriginals" classname="com.example.gratte.MusicTest" time="0.008"/>
+  <testcase name="commonChordsHaveAnOpenShapeFirst" classname="com.example.gratte.MusicTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
